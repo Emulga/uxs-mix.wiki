@@ -1,3 +1,6 @@
+Installation
+------------
+
 - Download from Github
 
 - Extract "uxs-mix-master.zip" archive
